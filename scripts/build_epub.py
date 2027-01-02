@@ -42,7 +42,7 @@ OUT = ROOT / "build" / "The Philosophy of Plotinus.epub"
 BOOK_ID = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, "reader-edition/philosophy-of-plotinus/1918"))
 
 # The Anamnesis Edition: its number (raise it for each release) and who prepared it
-EDITION, EDITION_YEAR, EDITOR = "1.0", "2026", "Daniel Stout II"
+EDITION, EDITION_YEAR, EDITOR = "1.1", "2027", "Daniel Stout II"
 REPO = "https://github.com/djstout/philosophy-of-plotinus"
 SCANS = ["https://archive.org/details/philosophyofplot01inge", "https://archive.org/details/philosophyofplot02ingeuoft"]
 
