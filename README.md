@@ -64,8 +64,8 @@ every lecture, and its own index; and the Addenda at the end of Volume II add to
 - **The Syllabus of each volume**, Inge's summary of the argument of each lecture, in its place.
 - **Notes that pop up.** All 999 footnotes, linked both ways and numbered through each lecture (the book numbers them
   afresh on each page). Each gives the page it is printed on.
-- **The Greek, restored.** Every Greek word and quotation, garbled by all the readings, was set again from the scan,
-  accents and breathings included.
+- **The Greek, restored.** Every Greek word and quotation, garbled by all the readings, was set again from the scan as
+  it is printed, unusual accents and breathings included, and checked against two further readings made for Greek.
 - **The indexes, linked.** Both of them, read from the scan entry by entry; all 1,690 of their page numbers are links
   to their pages in that volume.
 - **The Addenda, linked.** Each of the 26 additions is a link to the page it adds to.

@@ -12,6 +12,8 @@ shows the right letter or stop ("or’ginal", i. xiv; "Wit out", ii. 101; "533?"
 | 111 | i. 89 | ‘Those beings,’ he says, which are not | … he says, ‘which are not | Lectures IV, V: the opening quotation mark missing |
 | 116 | i. 94 | (βασιλεὺς ἀργός).¹ | (βασιλεὺς ἀργός). | Lectures IV, V: a stray note figure; the page's one note, 1, is marked again after "the irrational Soul" and belongs there |
 | 116 | i. 94 | sciicet | scilicet | the same page, note 1 (Chalcidius) |
+| 225 | i. 203 | μέσην τάξὲν | μέσην τάξιν | Lecture on the Soul, note: ε for ι |
+| 1020 | ii. 4 | ὡς ἔστιντ | ὡς ἔστιν | note (Parmenides): a stray τ |
 | 1047 | ii. 31 | Swendenborg | Swedenborg | Lectures XII, XIII |
 | 1058 | ii. 42 | nad | and | Lectures XIV–XVI |
 | 1132 | ii. 116 | abtract | abstract | Lectures XVII–XIX |
@@ -42,3 +44,6 @@ shows the right letter or stop ("or’ginal", i. xiv; "Wit out", ii. 101; "533?"
   links to it.
 - The Proclus entry of the Index to Volume II (ii. 252): the scan's margin cuts off the stop after "127" and "192";
   the semicolons the entry uses elsewhere are supplied.
+- Accents and breathings of the Greek that differ from the usual ones, such as στοργῃ and ἑαυτῃ without the circumflex,
+  τὴς (i. 96, ii. 118) and ἐτερότητι (ii. 85). Where the print is too worn to tell one breathing from the other, the usual
+  one is set.
